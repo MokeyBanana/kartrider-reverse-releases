@@ -1,4 +1,4 @@
-# kartrider-releases
+# kartrider-reverse-releases
 
 https://discord.gg/SxypmHEtWt
 
